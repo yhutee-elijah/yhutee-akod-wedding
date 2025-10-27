@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next { height: 100%; }
+body { @apply bg-white text-gray-900 antialiased; }
+.bg-cream { background-color: #fff8f0; }
+.text-gold { color: #b8904b; }
+.border-gold { border-color: #eeddb4; }
